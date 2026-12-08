@@ -45,6 +45,8 @@ void readData(char *fname) {
 
 int main(int argc, char *argv[]) {
     char *fname = "input.txt";
+    // set stdout to unbuffered
+    setvbuf(stdout, NULL, _IONBF, 0);
 
     // when another input file is specified
     if (argc != 1) {
